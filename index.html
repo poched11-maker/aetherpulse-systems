@@ -28,6 +28,7 @@
       </a>
       <nav aria-label="Main navigation" class="flex items-center gap-5 text-xs font-medium text-slate-300 sm:gap-8 sm:text-sm">
         <a class="transition hover:text-emerald-400" href="#services">Services</a>
+        <a class="hidden transition hover:text-emerald-400 sm:inline" href="demos/index.html">Examples</a>
         <a class="transition hover:text-emerald-400" href="#architecture">Standards</a>
         <a class="transition hover:text-emerald-400" href="#policies">Policies</a>
       </nav>
@@ -117,8 +118,12 @@
           <article class="rounded-2xl border border-slate-800 bg-slate-950 p-6"><p class="text-xs font-semibold uppercase tracking-widest text-emerald-400">02 · Checks</p><h3 class="mt-3 font-semibold text-white">Six automated QA gates</h3><ul class="mt-2 space-y-2 text-sm leading-6 text-slate-400"><li>Syntax and lint checks</li><li>Unit tests</li><li>Causal / future-truncation check</li><li>Deterministic replay</li><li>Secret and package scan</li><li>Scope and deliverable validation</li></ul></article>
           <article class="rounded-2xl border border-slate-800 bg-slate-950 p-6"><p class="text-xs font-semibold uppercase tracking-widest text-emerald-400">03 · Handoff</p><h3 class="mt-3 font-semibold text-white">You can inspect the result</h3><p class="mt-2 text-sm leading-6 text-slate-400">Deliverables include documentation and relevant test output. Execution builds are paper/simulation-first. You control any later broker setup and are responsible for independently reviewing and testing software before use.</p></article>
         </div>
+        <div class="mt-6 rounded-xl border border-slate-800 bg-slate-950 px-5 py-4 text-sm leading-6 text-slate-300">
+          <span class="font-semibold text-white">See example deliverables:</span> inspect the audit report, synthetic causal backtest, and paper-only execution wrapper, including their source and tests, on our <a class="font-semibold text-emerald-300 underline decoration-emerald-400/40 underline-offset-4 hover:text-emerald-200" href="demos/index.html">sample work page</a>.
+        </div>
         <div class="mt-6 rounded-xl border border-emerald-400/20 bg-emerald-400/5 px-5 py-4 text-sm leading-6 text-slate-300">
-          <p><span class="font-semibold text-white">Factory test status:</span> 36 local automated tests passed on December 29, 2026 (23 Python tests and 13 Worker/email tests). These cover synthetic fixtures and mocked service calls, including secret rejection, missing deliverables, causal checks, payment-to-intake matching, QA gating, and email attachment limits.</p>
+          <p><span class="font-semibold text-white">Factory test status:</span> 36 existing factory and orchestration tests passed, plus 15 new sample-deliverable tests (3 Tier 1, 6 Tier 2, and 6 Tier 3). The new samples cover causal timing, friction, audit findings, paper-mode defaults, order deduplication, risk limits, and kill-switch behavior.</p>
+          <p class="mt-2"><a class="font-semibold text-emerald-300 underline decoration-emerald-400/40 underline-offset-4 hover:text-emerald-200" href="demos/index.html">Review the three finished demo packages and download their source →</a> Each package includes a README and a command to reproduce its local test run.</p>
           <p class="mt-2"><span class="font-semibold text-white">Operational status:</span> live Stripe-to-intake-to-build-to-email delivery has not been verified end to end. Automated checkout processing remains test-mode-only; paid orders begin with a project scope review. Tier 3 and orders involving uploaded files require manual review.</p>
         </div>
       </div>

@@ -1,0 +1,14 @@
+{
+  "tier": 2,
+  "blocked": false,
+  "summary": "Deterministic synthetic breakout backtest with next-bar fills, friction, risk exits, and session reporting.",
+  "files": [
+    "AUDIT_SUMMARY.md",
+    "backtest.py",
+    "sample_candles.csv",
+    "LOGIC_AUDIT.md",
+    "README.md",
+    "tests/test_backtest.py",
+    "tests/test_causal_integrity.py"
+  ]
+}

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Review three reproducible synthetic examples: a strategy audit, a causal backtest, and a paper-only execution wrapper.">
+  <title>Example Deliverables | AetherPulse Systems</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased">
+  <header class="border-b border-slate-800">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-5 py-5 sm:px-8">
+      <a href="../index.html" class="font-semibold tracking-wide">AetherPulse <span class="text-emerald-400">Systems</span></a>
+      <a href="../index.html#services" class="text-sm text-emerald-300 hover:text-emerald-200">Back to tiers →</a>
+    </div>
+  </header>
+  <main class="mx-auto max-w-6xl px-5 py-14 sm:px-8 sm:py-20">
+    <div class="max-w-3xl">
+      <p class="text-sm font-semibold uppercase tracking-[0.18em] text-emerald-400">Sample work</p>
+      <h1 class="mt-3 text-3xl font-semibold tracking-tight text-white sm:text-5xl">Three reviewable dry runs.</h1>
+      <p class="mt-5 leading-7 text-slate-300">Each download is a finished, reproducible example of the type of deliverable in its tier. The audit and OHLCV fixture are fictional; the execution example uses only an in-memory mock broker. No customer data, real market feed, or live order was used.</p>
+    </div>
+
+    <div class="mt-8 rounded-xl border border-amber-400/30 bg-amber-400/5 p-5 text-sm leading-6 text-amber-100">
+      These examples demonstrate software behavior and testing. They are not investment advice, live-trading results, or evidence of expected returns. The Tier 3 sample is paper-only and contains no broker connection.
+    </div>
+
+    <div class="mt-10 grid gap-6 lg:grid-cols-3">
+      <article class="flex flex-col rounded-2xl border border-slate-800 bg-slate-900/60 p-6">
+        <p class="text-xs font-semibold uppercase tracking-widest text-emerald-400">Tier 1 · $250</p>
+        <h2 class="mt-3 text-xl font-semibold">Strategy &amp; Entry Audit</h2>
+        <p class="mt-3 text-sm leading-6 text-slate-400">A fictional strategy excerpt is reviewed for future-bar leakage, same-bar fills, missing fees and slippage, absent risk caps, and an aggregate report that cannot show session concentration.</p>
+        <ul class="mt-5 space-y-2 text-sm text-slate-300">
+          <li>3 audit checks passed</li>
+          <li>5 findings with cited sample evidence</li>
+          <li>Written correction notes included</li>
+        </ul>
+        <a class="mt-auto pt-7 text-sm font-semibold text-emerald-300 hover:text-emerald-200" href="downloads/tier1_audit.zip">Download Tier 1 example →</a>
+      </article>
+
+      <article class="flex flex-col rounded-2xl border border-emerald-400/40 bg-slate-900 p-6 shadow-[0_0_40px_rgba(16,185,129,.08)]">
+        <p class="text-xs font-semibold uppercase tracking-widest text-emerald-400">Tier 2 · $500</p>
+        <h2 class="mt-3 text-xl font-semibold">Causal Backtest Engine</h2>
+        <p class="mt-3 text-sm leading-6 text-slate-400">A seeded 240-bar synthetic 5-minute fixture across five sessions. Signals use completed bars and enter at the next bar open; commission, slippage, stop/target priority, drawdown, and session concentration are reported.</p>
+        <dl class="mt-5 grid grid-cols-2 gap-x-3 gap-y-2 text-sm">
+          <dt class="text-slate-500">Trades</dt><dd class="text-slate-200">9</dd>
+          <dt class="text-slate-500">Gross P&amp;L</dt><dd class="text-slate-200">$1.9882</dd>
+          <dt class="text-slate-500">Fees + slippage</dt><dd class="text-slate-200">$2.7308</dd>
+          <dt class="text-slate-500">Net P&amp;L</dt><dd class="text-rose-300">-$0.7426</dd>
+          <dt class="text-slate-500">Win rate</dt><dd class="text-slate-200">44.44%</dd>
+          <dt class="text-slate-500">Max drawdown</dt><dd class="text-slate-200">$1.4023</dd>
+        </dl>
+        <p class="mt-4 text-xs leading-5 text-slate-500">Synthetic units only. Costs exceed gross P&amp;L in this example; no real-market inference is intended.</p>
+        <p class="mt-4 text-sm text-slate-300">6 tests passed, including deterministic replay, cost drag, next-bar fill timing, and future-truncation integrity.</p>
+        <a class="mt-auto pt-7 text-sm font-semibold text-emerald-300 hover:text-emerald-200" href="downloads/tier2_backtest.zip">Download Tier 2 example →</a>
+      </article>
+
+      <article class="flex flex-col rounded-2xl border border-slate-800 bg-slate-900/60 p-6">
+        <p class="text-xs font-semibold uppercase tracking-widest text-emerald-400">Tier 3 · $900</p>
+        <h2 class="mt-3 text-xl font-semibold">Paper Execution Wrapper</h2>
+        <p class="mt-3 text-sm leading-6 text-slate-400">A mock-broker scenario validates a synthetic order and rejects duplicate IDs, oversized positions, an invalid protective stop, and a new order after the daily loss cap.</p>
+        <ul class="mt-5 space-y-2 text-sm text-slate-300">
+          <li>1 mock paper order accepted</li>
+          <li>4 unsafe cases rejected</li>
+          <li>6 risk and mode tests passed</li>
+          <li>Live mode is refused</li>
+        </ul>
+        <a class="mt-auto pt-7 text-sm font-semibold text-emerald-300 hover:text-emerald-200" href="downloads/tier3_paper_bot.zip">Download Tier 3 example →</a>
+      </article>
+    </div>
+
+    <section class="mt-12 rounded-2xl border border-slate-800 bg-slate-900/40 p-6 sm:p-8">
+      <h2 class="text-xl font-semibold">Run them yourself</h2>
+      <p class="mt-3 text-sm leading-6 text-slate-400">Each ZIP contains its source, sample inputs, documentation, and tests. From the extracted folder, run the commands shown in its README with Python 3.10 or newer. These local demo tests are separate from the Linux bubblewrap QA runner; that hosted runner has not been exercised end to end.</p>
+      <p class="mt-3 text-sm leading-6 text-slate-400">Payment-to-intake, GitHub build, QA callback, and Gmail delivery are not demonstrated here. The examples prove only the listed offline behavior.</p>
+    </section>
+  </main>
+  <footer class="border-t border-slate-800">
+    <div class="mx-auto flex max-w-6xl flex-col gap-3 px-5 py-7 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between sm:px-8">
+      <p>© 2026 AetherPulse Systems · Synthetic examples, not financial advice.</p>
+      <a class="hover:text-emerald-300" href="mailto:mtgdealdeskapp@gmail.com">mtgdealdeskapp@gmail.com</a>
+    </div>
+  </footer>
+</body>
+</html>

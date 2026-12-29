@@ -1,0 +1,14 @@
+{
+  "tier": 3,
+  "blocked": false,
+  "summary": "Paper-only order guard dry run with mock broker, duplicate protection, risk caps, and a daily loss halt.",
+  "files": [
+    "AUDIT_SUMMARY.md",
+    "bot.py",
+    "dry_run.py",
+    "config.example.env",
+    "LOGIC_AUDIT.md",
+    "README.md",
+    "tests/test_bot.py"
+  ]
+}

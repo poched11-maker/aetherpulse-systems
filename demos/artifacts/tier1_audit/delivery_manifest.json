@@ -1,0 +1,13 @@
+{
+  "tier": 1,
+  "blocked": false,
+  "summary": "Synthetic audit identifies look-ahead, fill timing, omitted costs, missing risk caps, and session concentration.",
+  "files": [
+    "AUDIT_SUMMARY.md",
+    "AUDIT_REPORT.md",
+    "LOGIC_AUDIT.md",
+    "README.md",
+    "tests/test_audit.py",
+    "PATCH_NOTES.md"
+  ]
+}
