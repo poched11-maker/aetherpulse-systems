@@ -43,7 +43,7 @@
             <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span> Independent quant engineering
           </div>
           <h1 class="max-w-4xl text-4xl font-semibold leading-[1.1] tracking-tight text-white sm:text-5xl lg:text-6xl">Custom Python Trading Infrastructure, Causal Backtesting &amp; Execution Automation</h1>
-          <p class="mt-6 max-w-2xl text-base leading-7 text-slate-300 sm:text-lg sm:leading-8">Production-grade algorithmic engineering, zero-lookahead simulation engines, and risk-guarded broker wrappers for independent traders and quantitative teams.</p>
+          <p class="mt-6 max-w-2xl text-base leading-7 text-slate-300 sm:text-lg sm:leading-8">Custom Python trading tools, causal backtesting, and risk-aware execution wrappers built to documented requirements and checked with repeatable tests.</p>
           <div class="mt-9 flex flex-col gap-3 sm:flex-row">
             <a href="#services" class="inline-flex min-h-12 items-center justify-center rounded-lg bg-emerald-500 px-5 py-3 text-sm font-semibold text-slate-950 shadow-glow transition hover:bg-emerald-400 focus:outline-none focus:ring-2 focus:ring-emerald-300 focus:ring-offset-2 focus:ring-offset-slate-950">View Engineering Tiers <span class="ml-2" aria-hidden="true">→</span></a>
           </div>
@@ -82,8 +82,8 @@
           </article>
           <article class="flex flex-col rounded-2xl border border-slate-800 bg-slate-950 p-6 sm:p-7">
             <div class="flex items-start justify-between gap-4"><div><p class="text-xs font-semibold uppercase tracking-widest text-emerald-400">Tier 3</p><h3 class="mt-2 text-xl font-semibold text-white">Live Execution Wrapper Build</h3></div><p class="text-2xl font-semibold text-white">$900</p></div>
-            <p class="mt-5 text-sm leading-6 text-slate-400">Turnkey Python live execution bot and broker API wrapper connected to your own API keys (Alpaca or CCXT exchanges) with hard stops and automated telemetry.</p>
-            <ul class="mt-6 space-y-3 text-sm text-slate-300"><li class="flex gap-3"><span class="text-emerald-400">✓</span>Alpaca &amp; CCXT broker API integration</li><li class="flex gap-3"><span class="text-emerald-400">✓</span>Hard stop-loss, ask-slippage &amp; kill-switch guards</li><li class="flex gap-3"><span class="text-emerald-400">✓</span>Real-time Discord/webhook alerts &amp; state logs</li></ul>
+            <p class="mt-5 text-sm leading-6 text-slate-400">A paper-mode-first Python execution wrapper designed around your broker requirements. You keep control of your broker account and credentials; we do not ask you to send live API secrets.</p>
+            <ul class="mt-6 space-y-3 text-sm text-slate-300"><li class="flex gap-3"><span class="text-emerald-400">✓</span>Alpaca or CCXT adapter, scoped to your written requirements</li><li class="flex gap-3"><span class="text-emerald-400">✓</span>Configurable stop, position, and kill-switch checks</li><li class="flex gap-3"><span class="text-emerald-400">✓</span>Alerts and state logs where included in the agreed scope</li></ul>
             <a class="mt-8 inline-flex min-h-11 items-center justify-center rounded-lg border border-emerald-400/40 px-4 py-3 text-sm font-semibold text-emerald-300 transition hover:border-emerald-300 hover:bg-emerald-400/10 focus:outline-none focus:ring-2 focus:ring-emerald-300" href="https://buy.stripe.com/00w14f4dK08Z1sg6kXeQM02" target="_blank" rel="noopener noreferrer">Order Build — $900</a>
           </article>
         </div>
@@ -101,6 +101,25 @@
           <article class="rounded-2xl border border-slate-800 bg-slate-900/50 p-6"><div class="text-emerald-400" aria-hidden="true">◇</div><h3 class="mt-4 font-semibold text-white">Strict Data &amp; Key Isolation</h3><p class="mt-2 text-sm leading-6 text-slate-400">Client-supplied API keys only.</p></article>
           <article class="rounded-2xl border border-slate-800 bg-slate-900/50 p-6"><div class="text-emerald-400" aria-hidden="true">▤</div><h3 class="mt-4 font-semibold text-white">Deterministic Verification</h3><p class="mt-2 text-sm leading-6 text-slate-400">Automated unit tests &amp; replay validation.</p></article>
           <article class="rounded-2xl border border-slate-800 bg-slate-900/50 p-6"><div class="text-emerald-400" aria-hidden="true">⌁</div><h3 class="mt-4 font-semibold text-white">Risk-First Execution</h3><p class="mt-2 text-sm leading-6 text-slate-400">Hard stops, rate-limit handling &amp; state locks.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="verification" class="scroll-mt-24 border-y border-slate-900 bg-slate-900/35">
+      <div class="mx-auto max-w-7xl px-5 py-20 sm:px-8 sm:py-24">
+        <div class="max-w-3xl">
+          <p class="text-sm font-semibold uppercase tracking-[0.18em] text-emerald-400">Process &amp; verification</p>
+          <h2 class="mt-3 text-3xl font-semibold tracking-tight text-white sm:text-4xl">A reviewable build, with limits stated up front.</h2>
+          <p class="mt-4 leading-7 text-slate-400">We start from your written scope, keep credentials out of project files, and provide code and test evidence you can inspect. Automated checks support engineering review; they do not establish that a strategy is profitable or suitable for live trading.</p>
+        </div>
+        <div class="mt-8 grid gap-5 lg:grid-cols-3">
+          <article class="rounded-2xl border border-slate-800 bg-slate-950 p-6"><p class="text-xs font-semibold uppercase tracking-widest text-emerald-400">01 · Scope</p><h3 class="mt-3 font-semibold text-white">Requirements before code</h3><p class="mt-2 text-sm leading-6 text-slate-400">We confirm the asset class, symbols and timeframe, data source, entry and exit rules, and fee and slippage assumptions. Missing or conflicting requirements go to review before a build proceeds.</p></article>
+          <article class="rounded-2xl border border-slate-800 bg-slate-950 p-6"><p class="text-xs font-semibold uppercase tracking-widest text-emerald-400">02 · Checks</p><h3 class="mt-3 font-semibold text-white">Six automated QA gates</h3><ul class="mt-2 space-y-2 text-sm leading-6 text-slate-400"><li>Syntax and lint checks</li><li>Unit tests</li><li>Causal / future-truncation check</li><li>Deterministic replay</li><li>Secret and package scan</li><li>Scope and deliverable validation</li></ul></article>
+          <article class="rounded-2xl border border-slate-800 bg-slate-950 p-6"><p class="text-xs font-semibold uppercase tracking-widest text-emerald-400">03 · Handoff</p><h3 class="mt-3 font-semibold text-white">You can inspect the result</h3><p class="mt-2 text-sm leading-6 text-slate-400">Deliverables include documentation and relevant test output. Execution builds are paper/simulation-first. You control any later broker setup and are responsible for independently reviewing and testing software before use.</p></article>
+        </div>
+        <div class="mt-6 rounded-xl border border-emerald-400/20 bg-emerald-400/5 px-5 py-4 text-sm leading-6 text-slate-300">
+          <p><span class="font-semibold text-white">Factory test status:</span> 36 local automated tests passed on December 29, 2026 (23 Python tests and 13 Worker/email tests). These cover synthetic fixtures and mocked service calls, including secret rejection, missing deliverables, causal checks, payment-to-intake matching, QA gating, and email attachment limits.</p>
+          <p class="mt-2"><span class="font-semibold text-white">Operational status:</span> live Stripe-to-intake-to-build-to-email delivery has not been verified end to end. Automated checkout processing remains test-mode-only; paid orders begin with a project scope review. Tier 3 and orders involving uploaded files require manual review.</p>
         </div>
       </div>
     </section>
